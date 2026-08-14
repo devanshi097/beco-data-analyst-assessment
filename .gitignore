@@ -1,0 +1,29 @@
+# Confidential assessment data
+beco_sales_data.csv
+beco_sku_master.csv
+sales_merged.csv
+*.xlsx
+*.xls
+*.pbix
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
